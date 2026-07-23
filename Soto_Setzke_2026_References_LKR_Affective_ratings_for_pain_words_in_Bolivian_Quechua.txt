@@ -1,0 +1,32 @@
+
+Alvítez, Juan, Abigail Temoche, Arnaldo Munive-Degregori, Frank Mayta-Tovalino, Grecia Riofrio-Chung & Roman Mendoza. 2022. Learning and Understanding Quechua to Reduce Linguistic Distance in Oral Care in Latin America: A Narrative Review. Journal of International Oral Health 14(1). 10–16.
+Asano-Cavanagh, Yuko. 2014. Japanese interpretations of “pain” and the use of psychomimes. International Journal of Language and Culture 1. 216–238.
+Bălan, Oana, Gabriela Moise, Livia Petrescu, Alin Moldoveanu, Marius Leordeanu & Florica Moldoveanu. 2020. Emotion Classification Based on Biophysical Signals and Machine Learning Techniques. Symmetry 12(1). 21.
+Borelli, Eleonora, Davide Crepaldi, Carlo Adolfo Porro & Cristina Cacciari. 2018. The psycholinguistic and affective structure of words conveying pain. PLOS ONE 13(6). e0199658.
+Bradley, Margaret M. & Peter J. Lang. 1994. Measuring emotion: The self-assessment manikin and the semantic differential. Journal of Behavior Therapy and Experimental Psychiatry 25(1). 49–59.
+Braz, J., C. Solorzano, X. Wang & A. I. Basbaum. 2014. Transmitting pain and itch messages: a contemporary view of the spinal cord circuits that generate gate control. Neuron 82(3). 522–536.
+Camacho Rios, Gladys, Simeon Floyd & Félix Julca Guerrero. 2024. ¿Cuántas lenguas quechuas hay? Una estimación del número de lenguas quechuas. Lexis 48(1). 34–77.
+Camacho Rios, Gladys. 2022. Verbal Complexity in South Bolivian Quechua: Insights from the speech of monolingual elders. Dissertation. The University of Texas at Austin.
+Craig, A. D. 2003. A new view of pain as a homeostatic emotion. Trends in Neurosciences 26(6). 303–307.
+Danziger, Nicolas, Isabelle Faillenot & Roland Peyron. 2009. Can We Share a Pain We Never Felt? Neural Correlates of Empathy in Patients with Congenital Insensitivity to Pain. Neuron 61(2). 203–212.
+Eisenberger, Naomi I., Matthew D. Lieberman & Kipling D. Williams. 2003. Does Rejection Hurt? An fMRI Study of Social Exclusion. Science 302(5643). 290–292.
+Ekman, Paul. 1992. An argument for basic emotions. Cognition and Emotion 6(3-4). 169–200.
+García Camacho, Angélica. 2019. Apoyo en la interacción comunicativa entre el  paciente adulto mayor quechua hablante y el  profesional de la salud castellano hablante mediante la interpretación comunitaria,  coadyuvando en la superación de las barreras  lingüísticas en el acceso a los servicios de salud  pública del hospital clínico viedma. Cochabamba, Bolivia: Universidad Mayor de San Simón Trabajo Dirigido.
+Gendron, M., D. Roberson, J. M. van der Vyver & L. F. Barrett. 2014. Perceptions of emotion from facial expressions are not culturally universal: evidence from a remote culture. Emotion 14(2). 251–262.
+Huerta-Chavez, Vladimir, Luis A. Llamas-Alonso & Armando Quetzalcóatl Angulo-Chavira. 2025. Mexican Spanish adaptation for the Affective Norms for English Words (ANEW). Behavior Research Methods 57(6). 169.
+Image1: Structure of sensory system. https://upload.wikimedia.org/wikipedia/commons/1/17/Structure_of_sensory_system_%284_models%29_E.PNG
+Image2: Pan with fire. https://www.pexels.com/es-es/foto/33858056/
+Image3: Tooth extraction. https://www.pexels.com/es-es/foto/mujer-cuidado-dental-extraccion-paciente-6627566/
+Image4: Chilis. https://www.pexels.com/es-es/foto/pimientos-picantes-rojos-picantes-31025268/
+Image5: Soda. https://www.pexels.com/es-es/foto/primer-plano-de-un-refresco-con-cubitos-de-hielo-8879621/
+Image6: Inside Out. https://www.wired.com/2015/06/pixar-inside-out/
+Image7: Top Trumps. https://www.hypnogoria.com/tomb_origins.html
+Liu, Zhe, Anbang Xu, Yufan Guo, Jalal Mahmud, Haibin Liu & Rama Akkiraju. 2018. Seemo: A Computational Approach to See Emotions.
+McCaffery, Margo & Alexandra Beebe. 1989. Pain : clinical manual for nursing practice. St. Louis: Mosby.
+Mehrabian, Albert & James A. Russell. 1974. An approach to environmental psychology. Cambridge, MA, US: The MIT Press.
+Melzack, Ronald & Warren S Torgerson. 1971. On the language of pain. Anesthesiology 34(1). 50–59.
+Neubert, Till-Ansgar & Florian Beissner. 2019. Hannover Body Template. figshare. doi:10.6084/m9.figshare.7637387.v9. https://figshare.com/articles/dataset/Hannover_Body_Template/7637387/9 (23 July, 2026).
+Neubert, Till-Ansgar, Martin Dusch, Matthias Karst & Florian Beissner. 2018. Designing a Tablet-Based Software App for Mapping Bodily Symptoms: Usability Evaluation and Reproducibility Analysis. [Original Paper]. JMIR Mhealth Uhealth 6(5). e127.
+Russell, James A. 1980. A circumplex model of affect. Journal of Personality and Social Psychology 39(6). 1161–1178.
+Speed, Laura J. & Asifa Majid. 2020. Grounding language in the neglected senses of touch, taste, and smell. Cognitive Neuropsychology 37(5-6). 363–392.
+Speed, Laura J. & Marc Brysbaert. 2024. Ratings of valence, arousal, happiness, anger, fear, sadness, disgust, and surprise for 24,000 Dutch words. Behavior Research Methods 56(5). 5023–5039.
